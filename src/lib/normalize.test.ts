@@ -1,0 +1,2 @@
+import{describe,expect,it}from'vitest';import{normalizeDomain,normalizeEmail,normalizePhone}from'./normalize';
+describe('normalization',()=>{it('normalizes North American phones',()=>expect(normalizePhone('+1 (503) 555-0100')).toBe('5035550100'));it('normalizes email case and whitespace',()=>expect(normalizeEmail(' A@Example.COM ')).toBe('a@example.com'));it('normalizes domains',()=>expect(normalizeDomain('https://www.Example.com/path')).toBe('example.com'))});

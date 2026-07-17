@@ -1,0 +1,4 @@
+-- DEMO ONLY. Replace the UUIDs before running in a non-production local project.
+-- Production records are never inserted by migrations.
+-- insert into public.call_center_campaigns (id,name,description,status,created_by)
+-- values ('00000000-0000-0000-0000-000000000101','Demo campaign','Local development only','active','YOUR-AUTH-USER-UUID');
